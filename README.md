@@ -44,5 +44,5 @@ I focus on the intersection of **Software Engineering, Systems & Infrastructure,
 ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?logo=opencv&logoColor=white)
 
 ## 📫 Contact
-- **Email:** xxx@gmail.com
-- **Phone:** +84 898651227
+- **Email:** nhuytran264804@gmail.com
+- **Phone:** 0899533812
