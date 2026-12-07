@@ -1,8 +1,8 @@
 # Hi, I'm NhuY 👋
 
 Final-year Information Technology student at Saigon University with a computer engineering background, 
-currently enrolled in the **VinUni AI Thực Chiến program – Track 4: Computer Vision & Robotics**.
-I'm interested in applying AI and computer vision to healthcare and automation.
+having completed the **VinUni AI Thực Chiến program – Track 4: Computer Vision & Robotics**.
+I'm interested in applying AI and computer vision to healthcare and automation, and in network and cybersecurity, including secure deployment of systems and infrastructure.
 
 ## 🔭 Currently working on
 - An AI agent for electric motorbike consulting and sales (team project: LangGraph + RAG + FastAPI + React)
