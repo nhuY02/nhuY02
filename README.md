@@ -5,9 +5,11 @@ having completed the **VinUni AI Thực Chiến program – Track 4: Computer Vi
 I'm interested in applying AI and computer vision to healthcare and automation, and in network and cybersecurity, including secure deployment of systems and infrastructure.
 
 ## 🔭 Currently 
-- Recently completed: An AI agent for electric motorbike consulting and sales (team project: LangGraph + RAG + FastAPI + React)
-- Currently interning as a Forward Deployed Engineer (FDE) at Vinmec Ocean Park 2 - HaNoi.
-- Looking for full-time roles in AI / Computer Vision / DevOps and related fields.
+- Recently completed:
+  + An AI agent for electric motorbike consulting and sales for VinFast (team project: LangGraph + RAG + FastAPI + React)
+  + AgentShield, a payment verification layer that keeps AI shopping agents from paying on their own or being tricked into sending money to the wrong place (FastAPI + PostgreSQL + Docker)
+- Completed an internship as a Forward Deployed Engineer (FDE) at Vinmec Ocean Park 2, Hanoi
+- Looking for full-time roles in AI / Computer Vision / DevOps and related fields
 
 ## 🧪 Featured projects
 | Project | Description |
