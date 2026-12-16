@@ -47,6 +47,7 @@ I focus on the intersection of **Software Engineering, Systems & Infrastructure,
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?logo=opencv&logoColor=white)
 
-## 📫 Contact
-- **Email:** tranthinhuy@codelor.io.vn
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/YOUR_FACEBOOK_USERNAME)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tranthinhuy@codelor.io.vn)
 
