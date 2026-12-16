@@ -12,9 +12,11 @@ I focus on the intersection of **Software Engineering, Systems & Infrastructure,
   - **[Real-time 1v1 Number Search Game](https://github.com/nhuY02/NumberSearchGame)** — Multi-module Java 17 Client–Server networking app over raw TCP Sockets (Maven + MySQL/JDBC + jBCrypt)
 - **Open to full-time roles:** Fresher System Development Engineer / DevOps / Backend & Infrastructure / AI Systems.
 
-## 🏆 Honors & Awards
+## 🏆 Honors, Awards & Certifications
 ![MoMo TechDay 2026 - Top 100/500+ Teams](https://img.shields.io/badge/MoMo_TechDay_2026-Top_100_%2F_500%2B_Teams-A50064?style=flat-square)
+![VinUniversity - AI Thuc Chien Level 3 to 4](https://img.shields.io/badge/VinUniversity-AI_Thuc_Chien_(Level_3_%E2%86%92_4)-1E3A5F?style=flat-square)
 - **Top 100 / 500+ Teams — MoMo Tech Contest 2026 (Student Track):** Awarded *Certificate of Achievement* (Team **404 Not Found**, Cert No. `TD26-BR8HYF-1`, issued Dec 15, 2026) for **[MoMo AgentShield](https://github.com/nhuY02/MoMo-AgentShield)** — [📜 View Certificate](https://github.com/nhuY02/MoMo-AgentShield/blob/main/docs/momo-techday-2026-top100.png).
+- **Vingroup 20,000 Practical AI Talents Program — VinUniversity (Dec 2026):** Completed all 3 phases (*Foundation → Practical Simulation → Enterprise Internship*, **Level 3 → Level 4** under VinUni's 7-Level AI Competency Framework; Cert No. `13287/2026/VINUNI/CC-AI20K`) — [📜 View Certificate](certificates/vinuni-ai-thuc-chien-2026.jpg).
 
 ## 🚀 Core Engineering Projects
 | Project | Stack | Highlights |
