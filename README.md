@@ -12,10 +12,14 @@ I focus on the intersection of **Software Engineering, Systems & Infrastructure,
   - **[Real-time 1v1 Number Search Game](https://github.com/nhuY02/NumberSearchGame)** — Multi-module Java 17 Client–Server networking app over raw TCP Sockets (Maven + MySQL/JDBC + jBCrypt)
 - **Open to full-time roles:** Fresher System Development Engineer / DevOps / Backend & Infrastructure / AI Systems.
 
+## 🏆 Honors & Awards
+![MoMo TechDay 2026 - Top 100/500+ Teams](https://img.shields.io/badge/MoMo_TechDay_2026-Top_100_%2F_500%2B_Teams-A50064?style=flat-square)
+- **Top 100 / 500+ Teams — MoMo Tech Contest 2026 (Student Track):** Awarded *Certificate of Achievement* (Team **404 Not Found**, Cert No. `TD26-BR8HYF-1`, issued Dec 15, 2026) for **[MoMo AgentShield](https://github.com/nhuY02/MoMo-AgentShield)**.
+
 ## 🚀 Core Engineering Projects
 | Project | Stack | Highlights |
 |---|---|---|
-| **[MoMo AgentShield](https://github.com/nhuY02/MoMo-AgentShield)** | Python, FastAPI, PostgreSQL 17, Docker Compose, Caddy 2, GitHub Actions, AWS EC2, React/TS | Multi-job CI/CD with PostgreSQL service containers, OpenAPI contract checks & gated SSH auto-deploy to AWS EC2 (Ubuntu 24.04); least-privilege DB roles, Ed25519 signing, append-only SHA-256 audit hash-chain, WebAuthn, HTTP 429 rate limiting & HSTS/CSP hardening; E2E QA **9.53/10** with 6 security/reliability fixes |
+| **[MoMo AgentShield](https://github.com/nhuY02/MoMo-AgentShield)** | Python, FastAPI, PostgreSQL 17, Docker Compose, Caddy 2, GitHub Actions, AWS EC2, React/TS | **🏆 Top 100 / 500+ teams (MoMo TechDay 2026)**; multi-job CI/CD with PostgreSQL service containers, OpenAPI contract checks & gated SSH auto-deploy to AWS EC2 (Ubuntu 24.04); least-privilege DB roles, Ed25519 signing, append-only SHA-256 audit hash-chain, WebAuthn, HTTP 429 rate limiting & HSTS/CSP hardening; E2E QA **9.53/10** with 6 security/reliability fixes |
 | **[Electric Motorbike Platform (P-148)](https://github.com/nhuY02/P-148)** | Python, FastAPI, PostgreSQL, Alembic, Docker, GitHub Actions, LangGraph, React | Multi-stage non-root `Dockerfile` (`HEALTHCHECK`), operational `RUNBOOK.md`, interactive diagnostic CLI (`app.cli --offline`), automation scripts (`setup.sh`, `check_production_security.py`, `Makefile`), PR-gated CI (`ruff`, `pytest`), JWT/RBAC security & 57+ case offline eval suite |
 | **[Number Search Game (1v1)](https://github.com/nhuY02/NumberSearchGame)** | Java 17, TCP Socket, Apache Maven, JavaFX 21, MySQL/MariaDB, JDBC, jBCrypt | 3-module Maven Client–Server architecture over raw TCP Sockets (`port 12345`) with custom Base64 UTF-8 protocol, heartbeat & disconnect handling, multi-threaded `ClientHandler`, 1v1 `MatchMaker` queue, and BCrypt auth |
 
