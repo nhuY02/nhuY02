@@ -14,7 +14,7 @@ I focus on the intersection of **Software Engineering, Systems & Infrastructure,
 
 ## 🏆 Honors & Awards
 ![MoMo TechDay 2026 - Top 100/500+ Teams](https://img.shields.io/badge/MoMo_TechDay_2026-Top_100_%2F_500%2B_Teams-A50064?style=flat-square)
-- **Top 100 / 500+ Teams — MoMo Tech Contest 2026 (Student Track):** Awarded *Certificate of Achievement* (Team **404 Not Found**, Cert No. `TD26-BR8HYF-1`, issued Dec 15, 2026) for **[MoMo AgentShield](https://github.com/nhuY02/MoMo-AgentShield)**.
+- **Top 100 / 500+ Teams — MoMo Tech Contest 2026 (Student Track):** Awarded *Certificate of Achievement* (Team **404 Not Found**, Cert No. `TD26-BR8HYF-1`, issued Dec 15, 2026) for **[MoMo AgentShield](https://github.com/nhuY02/MoMo-AgentShield)** — [📜 View Certificate](https://github.com/nhuY02/MoMo-AgentShield/blob/main/docs/momo-techday-2026-top100.png).
 
 ## 🚀 Core Engineering Projects
 | Project | Stack | Highlights |
