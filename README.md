@@ -15,8 +15,10 @@ I focus on the intersection of **Software Engineering, Systems & Infrastructure,
 
 ## 🏆 Honors, Awards & Certifications
 ![MoMo TechDay 2026 - Top 100/500+ Teams](https://img.shields.io/badge/MoMo_TechDay_2026-Top_100_%2F_500%2B_Teams-A50064?style=flat-square)
+![IT Got Talent 2026 - Semifinalist](https://img.shields.io/badge/IT_Got_Talent_2026-Semifinalist-0F766E?style=flat-square)
 ![VinUniversity - AI Thuc Chien Level 3 to 4](https://img.shields.io/badge/VinUniversity-AI_Thuc_Chien_(Level_3_%E2%86%92_4)-1E3A5F?style=flat-square)
 - **Top 100 / 500+ Teams — MoMo Tech Contest 2026 (Student Track):** Awarded *Certificate of Achievement* (Team **404 Not Found**, Cert No. `TD26-BR8HYF-1`, issued Dec 15, 2026) for **[MoMo AgentShield](https://github.com/nhuY02/MoMo-AgentShield)**
+- **Semifinalist — IT Got Talent 2026 (11th Edition, HUTECH, Dec 2026):** Advanced to the Semifinal Round in the IT innovation competition.
 - **Vingroup 20,000 Practical AI Talents Program — VinUniversity (Dec 2026):** Completed all 3 phases (*Foundation → Practical Simulation → Enterprise Internship*, **Level 3 → Level 4** under VinUni's 7-Level AI Competency Framework; Cert No. `13287/2026/VINUNI/CC-AI20K`) 
 
 ## 🚀 Core Engineering Projects
